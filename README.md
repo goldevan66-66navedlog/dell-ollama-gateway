@@ -8,7 +8,9 @@ Benchmarks and final numbers are pending day 3 of work
 Mac/Phone --> (SSH tunnel / Tailscale) --> FastAPI Gateway (:8000) --> Ollama(:11434, Docker) --> Persistent Model Volume
 
 ## Security & Networking:
-Ollama has no built-in authentication method therefore will be using loopback binding (127.0.0.1) + private transport
+Ollama has no built-in authentication method therefore will be using loopback binding (127.0.0.1) + private transport.
+
+Checked if ports 11434 and 8000 were occupied and neither were occupied at the moment so are valid host ports
 
 ## Hardware & Model Plan (Table):
 OS, CPU, RAM, GPU/VRAM, planned  FAST_MODEL, planned LARGE_MODEL, quantization
